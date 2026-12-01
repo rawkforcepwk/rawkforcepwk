@@ -1,16 +1,13 @@
-## Hi there 👋
+## Building & Learning.
 
-<!--
-**rawkforcepwk/rawkforcepwk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Beginner Informatics student learning software development and gaining hands-on experience.
+- Currently developing a game project in Roblox Studio using Luau.
+- Archiving college coursework, practical labs, and coding assignments here.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📬 Contact
+
+---
+
+- ✉️ [nabilahsan388@gmail.com](mailto:nabilahsan388.com)
